@@ -5,11 +5,8 @@ require 'prawn/table'
 class BasePdf < Prawn::Document
   FONT = {
     'Alibaba' => {
-      bold: { file: "#{RailsData::Engine.root}/vendor/fonts/Alibaba-PuHuiTi-Bold.ttf" },
-      normal: { file: "#{RailsData::Engine.root}/vendor/fonts/Alibaba-PuHuiTi-Regular.ttf" }
-    },
-    'DingTalk' => {
-      normal: { file: "#{RailsData::Engine.root}/vendor/fonts/DingTalk-JinBuTi.ttf" }
+      bold: { file: Rails.root.join('../../fonts/Alibaba-PuHuiTi/Bold.ttf') },
+      normal: { file: Rails.root.join('../../fonts/Alibaba-PuHuiTi/Bold.ttf') }
     }
   }
   ALLOW_OPTIONS = [:position, :column_widths, :width, :row_colors, :cell_style]
